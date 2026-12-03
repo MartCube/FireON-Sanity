@@ -33,6 +33,24 @@ export default defineType({
 			],
 			validation: Rule => Rule.unique(),
 		}),
+		defineField({
+			name: 'products',
+			title: 'Products (beta)',
+			type: 'array',
+			of: [
+				defineArrayMember({
+					name: 'product',
+					title: 'Product',
+					type: 'reference',
+					weak: true,
+					to: [{ type: 'product' }],
+					options: {
+						disableNew: true,
+					},
+				})
+			],
+			validation: Rule => Rule.unique(),
+		}),
 	],
 	preview: {
 		prepare() {

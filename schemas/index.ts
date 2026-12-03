@@ -5,6 +5,7 @@ import partner from './objects/partner'
 import feature from './objects/feature'
 import techSpec from './objects/techSpec'
 import link from './objects/link'
+import attributeValue from './objects/attributeValue'
 // content blocks
 import intro from './blocks/intro'
 import contact from './blocks/contact'
@@ -22,6 +23,8 @@ import content from './content'
 import app from './docs/app'
 import magazine from './docs/magazine'
 import basket from './docs/basket'
+import attribute from './docs/attribute'
+import product from './docs/product'
 
 export const schemaTypes = [
 	metaTags,
@@ -30,6 +33,7 @@ export const schemaTypes = [
 	feature,
 	techSpec,
 	link,
+	attributeValue,
 
 	features,
 	techSpecs,
@@ -45,4 +49,6 @@ export const schemaTypes = [
 	app,
 	magazine,
 	basket,
+	attribute,
+	product,
 ]
